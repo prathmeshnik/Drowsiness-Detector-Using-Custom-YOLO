@@ -1,0 +1,10 @@
+opencv-python
+numpy
+pandas
+seaborn
+matplotlib
+scikit-learn
+torch
+torchvision
+ultralytics
+plyer

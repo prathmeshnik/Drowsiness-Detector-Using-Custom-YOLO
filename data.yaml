@@ -1,0 +1,9 @@
+path: ./dataset  # Root dataset directory
+train: dataset/train/close_eyes  # Train images directory
+train: dataset/train/open_eyes"  # Train images directory
+val: dataset/test/close_eyes # Test images directory (optional)
+val: dataset/test/open_eyes # Test images directory (optional)
+
+# Classes
+nc: 2  # Number of classes
+names: ['open_eyes', 'closed_eyes']  # Class names for eye detection
